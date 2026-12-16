@@ -1,0 +1,81 @@
+---
+title: "GIF Control"
+subtitle: "Play a GIF once, or a set number of times, then hold the last frame"
+format: sammi-brand-revealjs
+revealjs-plugins:
+  - gif-control
+---
+
+## Play once {data-menu-title="Play once"}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**`{.play-once}`**
+
+![](example_assets/countdown.gif){.play-once}
+:::
+
+::: {.column width="50%"}
+**No option: loops as usual**
+
+![](example_assets/countdown.gif)
+:::
+
+::::
+
+The left one counts down once and stays on **Go!** Click it to play it again.
+
+## A set number of plays
+
+![](example_assets/countdown.gif){gif-plays=2}
+
+`{gif-plays=2}` plays the countdown twice, then holds.
+
+## In a fragment
+
+The GIF starts when it appears, not when the slide does.
+
+. . .
+
+![](example_assets/countdown.gif){.play-once}
+
+## Every GIF on a slide {.play-once}
+
+Put the class on the slide (or any div) to apply it to every GIF inside.
+
+:::: {.columns}
+
+::: {.column width="50%"}
+![](example_assets/countdown.gif)
+:::
+
+::: {.column width="50%"}
+![](example_assets/countdown.gif){gif-plays=loop}
+:::
+
+::::
+
+`{gif-plays=loop}` on the right-hand one keeps it looping.
+
+## Installing
+
+Add the extension to your project:
+
+```bash
+quarto add bergam0t/quarto-gif-control
+```
+
+Then add the plugin to your document's YAML, or to `_quarto.yml`:
+
+```yaml
+revealjs-plugins:
+  - gif-control
+```
+
+To make every GIF play once unless it says otherwise:
+
+```yaml
+gif-control:
+  plays: 1
+```
