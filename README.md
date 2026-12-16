@@ -89,3 +89,15 @@ quarto add bergam0t/quarto-sammi-brand
 quarto add bergam0t/quarto-show-code
 quarto render example.qmd
 ```
+
+## Generative AI use disclosure and policy
+
+This extension has been written by Claude (Opus 5.5).
+
+Unlike my core repositories, where all AI-generated code is reviewed, this is just a small helper for slide generation. I have not reviewed all AI-generated code in this instance, but have tested the resulting extension in my own projects.
+
+We are happy to accept AI-supported contributions to this extension, but reserve the right to reject pull requests which are not felt to add value to the project.
+
+### A note about AI usage from Sammi
+
+I've been coding for over ten years, love the act of coding, and have significant concerns about the ethics and environmental impact of AI. However, I can't deny its utility as a solo maintainer when it comes to making all the features I want to include in my projects a reality. I hope you find these projects useful enough to help offset some of the downsides of AI, and will use them to help do some good in the world, or at least use them to claw back some of your time so you can spend more of it enjoying being human. For my part, I will continue to use AI critically and carefully, and I will try to make environmentally-conscious choices in my personal life to help balance the scales.
