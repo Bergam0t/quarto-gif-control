@@ -7,6 +7,7 @@ __pycache__/
 
 # Installed for the example only; not shipped with this extension
 _extensions/bergam0t/sammi-brand/
+_extensions/bergam0t/show-code/
 
 /.quarto/
 **/*.quarto_ipynb

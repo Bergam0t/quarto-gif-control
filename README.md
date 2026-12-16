@@ -82,9 +82,10 @@ playwright install chromium
 pytest tests
 ```
 
-The example deck uses the `sammi-brand` format, which isn't part of this extension. To render it, install that first:
+The example deck uses the `sammi-brand` format and the `show-code` filter, which aren't part of this extension. To render it, install them first:
 
 ```bash
 quarto add bergam0t/quarto-sammi-brand
+quarto add bergam0t/quarto-show-code
 quarto render example.qmd
 ```

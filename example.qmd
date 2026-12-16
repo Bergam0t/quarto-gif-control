@@ -4,9 +4,11 @@ subtitle: "Play a GIF once, or a set number of times, then hold the last frame"
 format: sammi-brand-revealjs
 revealjs-plugins:
   - gif-control
+filters:
+  - show-code
 ---
 
-## Play once {data-menu-title="Play once"}
+## Play once {data-menu-title="Play once" .show-code}
 
 :::: {.columns}
 
@@ -26,13 +28,13 @@ revealjs-plugins:
 
 The left one counts down once and stays on **Go!** Click it to play it again.
 
-## A set number of plays
+## A set number of plays {.show-code}
 
 ![](example_assets/countdown.gif){gif-plays=2}
 
 `{gif-plays=2}` plays the countdown twice, then holds.
 
-## In a fragment
+## In a fragment {.show-code}
 
 The GIF starts when it appears, not when the slide does.
 
@@ -40,7 +42,7 @@ The GIF starts when it appears, not when the slide does.
 
 ![](example_assets/countdown.gif){.play-once}
 
-## Every GIF on a slide {.play-once}
+## Every GIF on a slide {.play-once .show-code}
 
 Put the class on the slide (or any div) to apply it to every GIF inside.
 
@@ -79,3 +81,5 @@ To make every GIF play once unless it says otherwise:
 gif-control:
   plays: 1
 ```
+
+Then `{gif-plays=loop}` on a GIF keeps it looping.
